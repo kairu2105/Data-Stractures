@@ -1,2 +1,2 @@
-# Data-Stractures
-Data Stractures Assignments 
+# DSA_Assignments
+Data Structure and algorithm assignments
